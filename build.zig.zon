@@ -1,6 +1,6 @@
 .{
     .name = .zio,
-    .version = "0.20.1",
+    .version = "0.20.2-dev.1+vmvarela",
     .minimum_zig_version = "0.17.0",
     .fingerprint = 0xcf1598b354d576c4,
     .paths = .{
